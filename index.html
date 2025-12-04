@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pack Football Edition — Portfólio</title>
+  <meta name="description" content="Portfólio do Pack de design esportivo: backgrounds, brushes, fontes e ícones para projetos de futebol.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Rubik:wght@500;700&display=swap" rel="stylesheet">
+
+  <style>
+
+    :root{
+      --bg:#071028;
+      --card:#0b1630;
+      --muted:#a7b0c0;
+      --accent:#00E5BE;
+      --accent-2:#2BD4FF;
+      --glass: rgba(255,255,255,0.04);
+      --radius:14px;
+      --max-width:1100px;
+      --ff-sans: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+      --ff-display: 'Rubik', var(--ff-sans);
+    }
+
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family:var(--ff-sans);
+      background:linear-gradient(180deg,var(--bg) 0%, #041224 80%);
+      color:#e6eef7;
+      padding:32px 20px;
+    }
+
+    .wrap{max-width:var(--max-width);margin:0 auto}
+
+    header{
+      display:flex;align-items:center;justify-content:space-between;
+      margin-bottom:28px
+    }
+    nav a{color:var(--muted);text-decoration:none;margin-left:18px;font-weight:600}
+    nav a.cta{
+      background:linear-gradient(90deg,var(--accent),var(--accent-2));
+      padding:10px 14px;border-radius:10px;color:#012
+    }
+
+    .hero{
+      display:grid;
+      grid-template-columns:1fr 380px;
+      gap:28px;
+      align-items:center;
+      margin-bottom:28px
+    }
+
+    @media (max-width:900px){.hero{grid-template-columns:1fr}}
+
+    .card{
+      background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+      border-radius:var(--radius);
+      padding:22px;
+      box-shadow:0 6px 24px rgba(2,6,23,0.6)
+    }
+
+    .hero-left h2{font-family:var(--ff-display);font-size:28px;margin:0 0 8px}
+
+    .btn{
+      padding:12px 16px;border-radius:12px;border:0;font-weight:700;cursor:pointer
+    }
+    .btn-primary{
+      background:linear-gradient(90deg,var(--accent),var(--accent-2));
+      color:#012
+    }
+
+    .item{
+      background:linear-gradient(180deg, rgba(255,255,255,0.01), rgba(255,255,255,0.02));
+      padding:12px;border-radius:12px;display:flex;gap:12px;align-items:center
+    }
+
+    .gallery{
+      display:grid;grid-template-columns:repeat(4,1fr);gap:10px
+    }
+
+    @media (max-width:900px){.gallery{grid-template-columns:repeat(3,1fr)}}
+    @media (max-width:600px){.gallery{grid-template-columns:repeat(2,1fr)}}
+
+    .thumb-sm{
+      height:120px;border-radius:10px;background-size:cover;background-position:center;
+      border:1px solid rgba(255,255,255,0.03)
+    }
+
+    footer{
+      display:flex;align-items:center;justify-content:space-between;
+      padding:18px 12px;margin-top:30px;
+      background:linear-gradient(180deg, rgba(255,255,255,0.01), rgba(255,255,255,0.02));
+      border-radius:12px;color:var(--muted)
+    }
+
+  </style>
+</head>
+
+<body>
+  <div class="wrap">
+
+    <header>
+      <div>
+        <h1>DEV LEOZINHO</h1>
+        <p class="muted">PACK DE ARTES ESPORTIVAS</p>
+      </div>
+
+      <nav>
+        <a href="https://www.instagram.com/dev.leozinho/" target="_blank" class="cta">Contato</a>
+      </nav>
+    </header>
+
+    <!-- HERO -->
+    <main class="hero">
+      <div class="card hero-left">
+
+        <h2> Pack de Artes Esportivas — <span style="color:var(--accent)">Football Edition</span></h2>
+        <p class="muted">Um pacote completo com backgrounds, brushes, fontes, ícones e templates profissionais.</p>
+
+        <div class="actions" style="margin-top:20px">
+          <a href="#galeria">
+            <button class="btn btn-primary">Ver conteúdo do pack</button>
+          </a>
+        </div>
+
+      </div>
+
+    </main>
+
+    <!-- SOBRE -->
+    <section id="sobre" class="card">
+      <h3>Sobre o pack</h3>
+      <p class="muted">Este pack foi desenvolvido para acelerar sua criação de artes esportivas com qualidade profissional.</p>
+    </section>
+
+    <!-- RECURSOS -->
+    <section id="recursos">
+      <h3>O que vem no pack</h3>
+
+      <div class="gallery" style="margin-top:14px">
+        <div class="item card"><strong>40+ Backgrounds</strong></div>
+        <div class="item card"><strong>25 Brushes</strong></div>
+        <div class="item card"><strong>10 Fontes Premium</strong></div>
+        <div class="item card"><strong>200 Ícones</strong></div>
+        <div class="item card"><strong>Mockups</strong></div>
+        <div class="item card"><strong>Templates</strong></div>
+      </div>
+    </section>
+
+    <!-- GALERIA -->
+    <section id="galeria" style="margin-top:32px">
+      <h3>Galeria / Previews</h3>
+      <small class="muted">Clique para ampliar</small>
+
+      <div class="gallery" style="margin-top:16px">
+
+        <div class="thumb-sm" style="background-image:url('https://i.pinimg.com/736x/f6/aa/da/f6aada3942bd490e8519ecf77f0d80cc.jpg')"></div>
+
+        <div class="thumb-sm" style="background-image:url('https://i.pinimg.com/736x/4f/1d/2e/4f1d2e4c913d85cae856fe327d829139.jpg')"></div>
+
+        <div class="thumb-sm" style="background-image:url('https://i.pinimg.com/736x/33/eb/d7/33ebd7578a77821f814d4173e9f02806.jpg')"></div>
+
+        <div class="thumb-sm" style="background-image:url('https://i.pinimg.com/736x/27/56/fb/2756fb5f95bc249a50080e3106323a52.jpg')"></div>
+
+      </div>
+    </section>
+
+    <footer>
+      <div>
+        <strong>DEV LEOZINHO — Pack Football Edition</strong>
+      </div>
+
+      <div>
+        <a href="https://www.instagram.com/dev.leozinho/" target="_blank" style="color:var(--accent);font-weight:700">
+          Instagram
+        </a>
+      </div>
+    </footer>
+
+  </div>
+
+</body>
+</html>
